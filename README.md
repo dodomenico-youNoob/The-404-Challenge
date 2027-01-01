@@ -6,7 +6,7 @@ NOTE: The source code will not be distributed until official release!
 ## Rules (Based from Neoxx's)
 1. You have until night fall to gather supplies. Spend your time wisely! Once night hits you MUST venture into the hole, never to return to the surface again!
 
-*UPDATE (from Quang Thanh Phung): The Preparation time in this mod is 10 minutes. That IS already near nightfall buddy!*
+*UPDATE (from Quang Thanh Phung): The Preparation time in this mod is 10 minutes. That IS already near nightfall buddy! (And you MUST get in the cave in 45 second or that red barrier blocks you)*
 
 
 2. You can gather any resource you find top side, but venturing into any other caves (for iron mostly) is not allowed. Sunlit caves are allowed.
