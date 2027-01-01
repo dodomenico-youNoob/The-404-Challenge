@@ -1,5 +1,7 @@
 # The-404-Challenge
-A Minecraft Mod based on Neoxx's Original 
+A Minecraft Mod based on Neoxx's Original Challenge
+
+NOTE: The source code will not be distributed until official release!
 
 ## Rules (Based from Neoxx's)
 1. You have until night fall to gather supplies. Spend your time wisely! Once night hits you MUST venture into the hole, never to return to the surface again!
